@@ -1,8 +1,7 @@
 ### About Me  
-Data Analyst | Product Analytics | Dashboard Development | A/B Testing | Python & BI
+AI Engineer | Data Analyst | Product Analytics | Dashboard Development | A/B Testing | Python & BI
 
-I analyze product, user and business data and translate it into clear insights and dashboards.  
-Experienced with Power BI, SQL, Python, API integration, and analytics for digital products.
+I analyze product, user and business data and translate it into clear insights and currently on my way to become an AI engineer
 
 **Location:** Budapest, Hungary  
 **Connect:** [LinkedIn](https://www.linkedin.com/in/dariya-baigereyeva-772820261/)
